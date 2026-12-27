@@ -14,6 +14,12 @@ sembrano fatte a mano. Tu descrivi la cosa, l'agente la costruisce, guarda ogni 
 - **Painted**: le pennellate sono attaccate alla mesh. Una key light calda, una rim light fredda, tutto il resto al buio.
 - **Printed**: zero luci. Halftone, outline che trema e colore fuori registro stanno negli shader.
 
+## Come funziona
+
+<img src="assets/wireframe-clay-shading.jpg" alt="La stessa console in wireframe, clay render e shading finito" width="100%">
+
+L'agente scrive codice: costruisce le forme, le controlla nel clay render e poi aggiunge lo shading. Ti resta una scena vera, da girare, illuminare e cambiare.
+
 ## Quattro oggetti da aprire
 
 Sono in [`objects/`](objects), con texture e font già dentro. Serve **Blender 5.2 o più recente**: F12 per il render, Ctrl F12 per l'animazione.

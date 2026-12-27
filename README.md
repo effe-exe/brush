@@ -14,6 +14,13 @@ made by hand. You describe the thing. The agent builds it, looks at every render
 - **Painted**: brush strokes fixed to the mesh, one warm key light, one cold rim light, deep dark.
 - **Printed**: no lights at all. Halftone, wobbling outlines and slipped colour live in the shaders.
 
+## How it works
+
+<img src="assets/wireframe-clay-shading.jpg" alt="The same handheld as wireframe, clay render and finished shading" width="100%">
+
+The agent writes code, not prompts for an image model. It builds the shapes, checks them in clay, then adds the shading. You
+get a real scene that you can turn, light and change.
+
 ## Four objects to open
 
 In [`objects/`](objects), with textures and fonts packed inside. They need **Blender 5.2 or newer**.
