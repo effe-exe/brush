@@ -9,10 +9,15 @@ made by hand. You describe the thing. The agent builds it, looks at every render
 
 <p><img src="assets/pisola-moka.jpg" alt="A tired moka pot, printed look" width="24%"> <img src="assets/pasta.jpg" alt="Three pasta characters, printed look" width="24%"> <img src="assets/spia-handheld.jpg" alt="A see-through handheld with a camera eye, painted look" width="24%"> <img src="assets/concalma-keyboard.jpg" alt="A small keyboard, painted look" width="24%"></p>
 
-## Two looks
+## Three looks
 
 - **Painted**: brush strokes fixed to the mesh, one warm key light, one cold rim light, deep dark.
 - **Printed**: no lights at all. Halftone, wobbling outlines and slipped colour live in the shaders.
+- **Marker**: a painted night, with white scribbles that never sit still. The strokes change as the camera goes round.
+  It starts from a 3D model or from a photo, and gives you a still or a short clip.
+
+<p><img src="assets/marker-models.jpg" alt="A rover, a lunar lander, a teapot and a monkey head: plain models above, marker look below" width="100%"></p>
+<p><img src="assets/marker-photos.jpg" alt="A photo of a coffee cup, and the same cup painted in the marker look" width="100%"></p>
 
 ## How it works
 
@@ -47,12 +52,17 @@ your own language:
 
 > *A toaster in the printed look. It's offended because nobody eats bread any more. Show me the clay render first.*
 
+> *Take this photo and make a six second clip in the marker look.*
+
 The agent needs Blender 5 or newer, or Python 3.13 with `pip install bpy numpy scikit-image`.
+For photos also `pip install onnxruntime`.
 
 ## What to expect
 
 - Expect four to eight rounds before a picture is good. The skill tells the agent to show you work in progress.
 - It was tested with Blender 5.2.6 on Linux.
+- With a photo the camera only swings a little: the back of things isn't in the picture. With a 3D model it goes round.
+- The marker look takes about one or two minutes a full frame on 4 processor cores, so a clip is a job for the night.
 - It won't copy characters, scenes or products that belong to someone. It makes an original with the same energy.
 
 ## Credits and licence
@@ -60,4 +70,6 @@ The agent needs Blender 5 or newer, or Python 3.13 with `pip install bpy numpy s
 Made by [effe.exe](https://effedotexe.com) ([@effe-exe](https://github.com/effe-exe)), written up with Claude.
 Skill and objects are [CC BY 4.0](LICENSE): use them and change them, also for paid work, and say who made them.
 The lettering is [Gochi Hand](skills/brush/fonts/GochiHand-OFL.txt) by Juan Pablo del Peral, SIL Open Font License 1.1.
+Models in the marker pictures: Mars 2020 rover and Apollo lunar module courtesy of NASA, Utah Teapot courtesy of the University of Utah,
+Suzanne from Blender. Coffee photo by Rachel Michetti (CC0). Depth from photos uses [MiDaS](https://github.com/isl-org/MiDaS) (MIT). None of them endorse this project.
 Independent project, not affiliated with the Blender Foundation or Anthropic.

@@ -9,10 +9,15 @@ sembrano fatte a mano. Tu descrivi la cosa, l'agente la costruisce, guarda ogni 
 
 <p><img src="assets/pisola-moka.jpg" alt="Una moka stanca" width="24%"> <img src="assets/pasta.jpg" alt="Tre paste con un carattere" width="24%"> <img src="assets/spia-handheld.jpg" alt="Una console trasparente con un occhio" width="24%"> <img src="assets/concalma-keyboard.jpg" alt="Una piccola tastiera" width="24%"></p>
 
-## Due look
+## Tre look
 
 - **Painted**: le pennellate sono attaccate alla mesh. Una key light calda, una rim light fredda, tutto il resto al buio.
 - **Printed**: zero luci. Halftone, outline che trema e colore fuori registro stanno negli shader.
+- **Marker**: notte dipinta e scarabocchi bianchi che non stanno mai fermi. Le pennellate cambiano mentre la camera gira.
+  Parte da un modello 3D o da una foto, e ti dà un'immagine o una breve clip.
+
+<p><img src="assets/marker-models.jpg" alt="Un rover, un modulo lunare, una teiera e una testa di scimmia: sopra i modelli, sotto il look marker" width="100%"></p>
+<p><img src="assets/marker-photos.jpg" alt="La foto di una tazzina e la stessa tazzina nel look marker" width="100%"></p>
 
 ## Come funziona
 
@@ -35,9 +40,14 @@ Nell'app di Claude aggiungi [brush.zip](dist/brush.zip) alle skill, nelle impost
 
 > *Un tostapane nel look printed. È offeso perché nessuno mangia più il pane. Mostrami prima il clay render.*
 
+> *Prendi questa foto e fanne una clip di sei secondi nel look marker.*
+
 L'agente ha bisogno di Blender 5 o più recente, oppure di Python 3.13 con `pip install bpy numpy scikit-image`.
+Per le foto serve anche `pip install onnxruntime`. Con una foto la camera si sposta solo un po', con un modello 3D gli gira intorno.
+Nel look marker un frame intero chiede uno o due minuti su 4 core, quindi una clip conviene lanciarla la sera.
 
 ## Crediti e licenza
 
 Di [effe.exe](https://effedotexe.com), scritta insieme a Claude. Skill e oggetti sono [CC BY 4.0](LICENSE): usali e
 cambiali, anche per lavoro, e scrivi di chi sono. La scrittura è [Gochi Hand](skills/brush/fonts/GochiHand-OFL.txt) di Juan Pablo del Peral, licenza SIL OFL 1.1.
+Modelli nelle immagini del look marker: rover Mars 2020 e modulo lunare Apollo per gentile concessione della NASA, Utah Teapot per gentile concessione della University of Utah, Suzanne di Blender. Foto del caffè di Rachel Michetti (CC0). La profondità dalle foto usa [MiDaS](https://github.com/isl-org/MiDaS) (MIT). Nessuno di loro sostiene questo progetto.
