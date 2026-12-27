@@ -1,0 +1,12 @@
+Quattro oggetti 3D per Blender, di effe.exe
+
+pisola-moka.blend          una moka che vuole dormire ancora 5 minuti
+pasta.blend                al dente, scotta, stordita
+spia-console.blend         una console trasparente con un occhio e un gatto
+concalma-tastiera.blend    una tastiera che non ha fretta
+
+Serve Blender 5.2 o più recente. Apri il file e premi F12 per il render, Ctrl F12 per l'animazione.
+Moka e pasta sono veloci. Spia e la tastiera, senza GPU, chiedono circa un minuto a frame.
+
+Puoi usarli e cambiarli, anche per lavoro: scrivi solo che gli oggetti sono di effe.exe (licenza CC BY 4.0).
+La scrittura è il font Gochi Hand di Juan Pablo del Peral, licenza SIL OFL 1.1 (vedi GochiHand-OFL.txt).
