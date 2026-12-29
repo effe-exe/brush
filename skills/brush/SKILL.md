@@ -78,7 +78,8 @@ is another **hue**, never the same colour with black in it. An existing model: `
 -> [references/paint.md](references/paint.md)
 
 **5. Light it, then the air.** `P.light(...)` or lamps by hand, `P.sky`, `P.puff`. Fire, ice, snow and
-embers are drawn, not simulated -> [references/effects.md](references/effects.md). Focus, vignette, flares
+embers are drawn, not simulated -> [references/effects.md](references/effects.md).
+Lightning, charge-ups and blasts -> [references/energy.md](references/energy.md). Focus, vignette, flares
 and motion blur come last -> [references/lens.md](references/lens.md)
 
 **6. Look, small.** `P.render("out", [1], preview=True)`. Go through [references/review.md](references/review.md) and
