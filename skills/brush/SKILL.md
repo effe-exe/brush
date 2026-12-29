@@ -35,10 +35,10 @@ For the printed one do steps 2 and 3, then follow [references/print.md](referenc
 
 ## Four rules that never bend
 
-**1. Technique, not somebody's world.** This teaches how paint, light and timing work. Characters,
-places, symbols and names come from the person or from you. If they ask for a character, a scene or
-a trailer from an existing series, film or game, say in one line that you'll make an original one
-with the same energy, and offer two.
+**1. Technique first, and say whose world it is.** This teaches how paint, light and timing work. An original subject is the default.
+If they ask for a study of something from a series, film or game, build it yourself from looking at references, never from ripped models
+or textures, and name the makers next to it. Fan work like that is for showing and learning: no logos, not sold, no hint that the makers
+are involved. If they want to sell it, offer an original one with the same energy.
 
 **2. The paint is on the object.** Strokes are glued to the resting shape. If they slide when
 something turns or bends, it's broken: stop and fix it.

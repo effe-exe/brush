@@ -40,6 +40,12 @@ In [`objects/`](objects), with textures and fonts packed inside. They need **Ble
 F12 renders a frame, Ctrl F12 the animation. On 4 processor cores without a GPU a full frame of the printed ones
 takes about 10 seconds, the painted ones about a minute.
 
+## Three brushes for painting by hand
+
+For Procreate and for Blender's Texture Paint: hard-edged, bristly, and one for lightning. Files and settings in [`brushes/`](brushes).
+
+<p><img src="assets/brushes.jpg" alt="Strokes of the three brushes" width="40%"></p>
+
 ## Install the skill
 
 ```bash

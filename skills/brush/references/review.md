@@ -10,4 +10,4 @@ Open it, then make it as small as a stamp.
 7. **Floating.** Feet and objects touch the ground and darken it?
 8. **Edges.** Backdrop ends inside the picture? Cards seen from the side?
 9. **Sticking.** Render two frames far apart: strokes in the same place on the object?
-10. **Ours.** Would someone mistake it for a character or place that belongs to others? Change it.
+10. **Ours.** Would someone mistake it for a character or place that belongs to others? Change it, or, if it's a fan study they asked for, credit the makers next to it.

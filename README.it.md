@@ -29,6 +29,10 @@ L'agente scrive codice: costruisce le forme, le controlla nel clay render e poi 
 
 Sono in [`objects/`](objects), con texture e font già dentro. Serve **Blender 5.2 o più recente**: F12 per il render, Ctrl F12 per l'animazione.
 
+## Tre pennelli per dipingere a mano
+
+Per Procreate e per il Texture Paint di Blender: bordo netto, setole e uno per i fulmini. File e impostazioni in [`brushes/`](brushes).
+
 ## Installa la skill
 
 ```bash
